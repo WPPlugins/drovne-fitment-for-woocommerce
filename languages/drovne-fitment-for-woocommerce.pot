@@ -1,0 +1,1110 @@
+# Copyright (C) 2026 DROVNE
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DROVNE Fitment for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/drovne-fitment-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T18:26:06+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: drovne-fitment-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: drovne-fitment-for-woocommerce.php
+msgid "DROVNE Fitment for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: drovne-fitment-for-woocommerce.php
+msgid "Tells customers which parts fit what they own: a finder with levels you name, compatibility on every product, K-Type numbers and search by original part code."
+msgstr ""
+
+#. Author of the plugin
+#: drovne-fitment-for-woocommerce.php
+msgid "DROVNE"
+msgstr ""
+
+#. Author URI of the plugin
+#: drovne-fitment-for-woocommerce.php
+msgid "https://profiles.wordpress.org/drovne/"
+msgstr ""
+
+#: includes/class-admin-page.php:75
+#: includes/class-admin-page.php:76
+#: includes/class-admin-page.php:149
+#: includes/class-admin-page.php:154
+msgid "Fitment"
+msgstr ""
+
+#: includes/class-admin-page.php:115
+msgid "Delete this model? Its compatibility with every product is deleted too."
+msgstr ""
+
+#: includes/class-admin-page.php:127
+#: includes/class-admin-page.php:237
+#: includes/class-admin-page.php:301
+msgid "Models"
+msgstr ""
+
+#: includes/class-admin-page.php:128
+msgid "Import and export"
+msgstr ""
+
+#: includes/class-admin-page.php:129
+#: assets/blocks/finder/index.js:22
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php:138
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-admin-page.php:155
+msgid "Which parts fit which model, and the codes customers search for."
+msgstr ""
+
+#: includes/class-admin-page.php:158
+msgid "Fitment sections"
+msgstr ""
+
+#: includes/class-admin-page.php:188
+msgid "Model saved."
+msgstr ""
+
+#: includes/class-admin-page.php:189
+msgid "Model deleted."
+msgstr ""
+
+#: includes/class-admin-page.php:190
+msgid "A model with these names already exists. Edit that one instead."
+msgstr ""
+
+#: includes/class-admin-page.php:191
+msgid "Another model already has this K-Type number. A number names one exact type, so it belongs to one model only."
+msgstr ""
+
+#: includes/class-admin-page.php:192
+msgid "A K-Type number is a whole number greater than zero. Leave the field empty if the model has none."
+msgstr ""
+
+#: includes/class-admin-page.php:193
+msgid "Every level needs a name."
+msgstr ""
+
+#: includes/class-admin-page.php:194
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin-page.php:195
+msgid "Settings saved. The models you had got a name for each new level: rename them in the model list when you need to."
+msgstr ""
+
+#: includes/class-admin-page.php:196
+msgid "Settings saved. The last levels are gone and models left with the same names became one."
+msgstr ""
+
+#: includes/class-admin-page.php:197
+msgid "Settings saved, but the number of levels did not change: tick the box to remove the last levels."
+msgstr ""
+
+#: includes/class-admin-page.php:198
+msgid "The model list is empty."
+msgstr ""
+
+#: includes/class-admin-page.php:199
+msgid "Tick the box to confirm."
+msgstr ""
+
+#: includes/class-admin-page.php:200
+msgid "Settings saved, but the number of levels did not change: an import is still running."
+msgstr ""
+
+#: includes/class-admin-page.php:201
+msgid "The import is running in the background. This page shows its progress."
+msgstr ""
+
+#: includes/class-admin-page.php:202
+msgid "Import finished."
+msgstr ""
+
+#: includes/class-admin-page.php:203
+#: includes/woocommerce/class-importer.php:135
+msgid "An import is still running. Wait for it to finish."
+msgstr ""
+
+#. translators: 1: name of the first level, such as "Make", 2: how many different names it has.
+#: includes/class-admin-page.php:237
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#. translators: 1: name of the first level, such as "Make", 2: how many different names it has.
+#: includes/class-admin-page.php:238
+msgid "With K-Type"
+msgstr ""
+
+#: includes/class-admin-page.php:240
+msgid "Products with compatibility"
+msgstr ""
+
+#: includes/class-admin-page.php:241
+msgid "Universal parts"
+msgstr ""
+
+#: includes/class-admin-page.php:242
+#: includes/class-admin-page.php:641
+#: includes/woocommerce/class-product-box.php:154
+#: includes/woocommerce/class-storefront.php:355
+msgid "Reference codes"
+msgstr ""
+
+#: includes/class-admin-page.php:249
+msgid "Edit model"
+msgstr ""
+
+#: includes/class-admin-page.php:249
+msgid "Add a model"
+msgstr ""
+
+#: includes/class-admin-page.php:250
+msgid "Every level needs a name. Change the levels in Settings."
+msgstr ""
+
+#: includes/class-admin-page.php:272
+msgid "Production years"
+msgstr ""
+
+#: includes/class-admin-page.php:274
+msgid "From"
+msgstr ""
+
+#: includes/class-admin-page.php:275
+msgid "To"
+msgstr ""
+
+#: includes/class-admin-page.php:277
+msgid "Production years fill the year list of the finder. Leave \"To\" empty for a model still in production."
+msgstr ""
+
+#: includes/class-admin-page.php:284
+#: includes/class-admin-page.php:321
+msgid "K-Type"
+msgstr ""
+
+#: includes/class-admin-page.php:286
+msgid "Optional. The TecDoc number of this exact type, as your supplier gives it. Files that carry K-Type numbers then match this model whatever its names."
+msgstr ""
+
+#: includes/class-admin-page.php:291
+#: includes/class-admin-page.php:613
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin-page.php:293
+msgid "Save model"
+msgstr ""
+
+#: includes/class-admin-page.php:293
+#: includes/woocommerce/class-product-box.php:145
+msgid "Add model"
+msgstr ""
+
+#: includes/class-admin-page.php:302
+msgid "The things your parts fit. Products get them in their Compatibility tab. Search by any name or by K-Type number."
+msgstr ""
+
+#: includes/class-admin-page.php:306
+msgid "Search models"
+msgstr ""
+
+#: includes/class-admin-page.php:307
+msgid "Name or K-Type"
+msgstr ""
+
+#: includes/class-admin-page.php:308
+msgid "Search"
+msgstr ""
+
+#: includes/class-admin-page.php:319
+#: includes/class-admin-page.php:761
+#: includes/woocommerce/class-storefront.php:315
+msgid "Years"
+msgstr ""
+
+#: includes/class-admin-page.php:322
+msgid "Products"
+msgstr ""
+
+#: includes/class-admin-page.php:323
+msgid "Actions"
+msgstr ""
+
+#: includes/class-admin-page.php:332
+msgid "No model matches your search."
+msgstr ""
+
+#: includes/class-admin-page.php:333
+msgid "No models yet. Add the first one with the form, then give products their models in the Compatibility tab of each product."
+msgstr ""
+
+#. translators: %s: model name.
+#: includes/class-admin-page.php:354
+#, php-format
+msgid "Show the products that fit %s"
+msgstr ""
+
+#: includes/class-admin-page.php:365
+msgid "Page"
+msgstr ""
+
+#: includes/class-admin-page.php:370
+msgid "Edit"
+msgstr ""
+
+#: includes/class-admin-page.php:378
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: number of models.
+#: includes/class-admin-page.php:408
+#, php-format
+msgid "%s model"
+msgid_plural "%s models"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-page.php:448
+msgid "Import a CSV file"
+msgstr ""
+
+#: includes/class-admin-page.php:449
+msgid "You see a preview first: nothing changes until you apply it."
+msgstr ""
+
+#: includes/class-admin-page.php:456
+msgid "What the file holds"
+msgstr ""
+
+#: includes/class-admin-page.php:464
+msgid "What to do"
+msgstr ""
+
+#: includes/class-admin-page.php:470
+msgid "Replace and remove only touch the products named in the file. Remove deletes the rows of the file: compatibility, codes, or models with all their compatibility. A model list has no replace: it adds the models that are missing and fills in years and K-Type numbers they lack."
+msgstr ""
+
+#: includes/class-admin-page.php:473
+msgid "CSV file"
+msgstr ""
+
+#: includes/class-admin-page.php:475
+msgid "UTF-8, separated by commas or semicolons, with a header row. Products are matched by SKU, or by product_id when the SKU is empty."
+msgstr ""
+
+#: includes/class-admin-page.php:479
+#: includes/class-admin-page.php:532
+msgid "Preview"
+msgstr ""
+
+#: includes/class-admin-page.php:487
+msgid "Export and templates"
+msgstr ""
+
+#: includes/class-admin-page.php:488
+msgid "Exported files use the import format: edit them in a spreadsheet and import them back."
+msgstr ""
+
+#: includes/class-admin-page.php:498
+msgid "Template"
+msgstr ""
+
+#: includes/class-admin-page.php:499
+msgid "Export"
+msgstr ""
+
+#. translators: %s: list such as "level_1 = Make, level_2 = Model".
+#: includes/class-admin-page.php:510
+#, php-format
+msgid "Level columns: %s. A header with the level name works too."
+msgstr ""
+
+#: includes/class-admin-page.php:514
+msgid "Compatibility: a model is named by its levels, by its K-Type number, or by both; year_from and year_to may stay empty. Codes: type is oe (original) or equivalent; empty means oe. Universal parts are set on each product, not in the file."
+msgstr ""
+
+#: includes/class-admin-page.php:533
+msgid "Import in progress"
+msgstr ""
+
+#: includes/class-admin-page.php:534
+msgid "Last import"
+msgstr ""
+
+#: includes/class-admin-page.php:548
+msgid "Finished"
+msgstr ""
+
+#: includes/class-admin-page.php:548
+msgid "Running"
+msgstr ""
+
+#: includes/class-admin-page.php:548
+msgid "Not applied yet"
+msgstr ""
+
+#: includes/class-admin-page.php:553
+msgid "Rows read"
+msgstr ""
+
+#. translators: %d: number of products.
+#: includes/class-admin-page.php:554
+#, php-format
+msgid "for %d product"
+msgid_plural "for %d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products.
+#: includes/class-admin-page.php:555
+msgid "Rows ready"
+msgstr ""
+
+#: includes/class-admin-page.php:557
+msgid "Products not found"
+msgstr ""
+
+#: includes/class-admin-page.php:557
+#: includes/class-admin-page.php:559
+msgid "rows skipped"
+msgstr ""
+
+#: includes/class-admin-page.php:559
+#: includes/class-admin-page.php:594
+msgid "Rows with errors"
+msgstr ""
+
+#: includes/class-admin-page.php:561
+msgid "New models"
+msgstr ""
+
+#: includes/class-admin-page.php:561
+msgid "created"
+msgstr ""
+
+#: includes/class-admin-page.php:561
+msgid "to be created"
+msgstr ""
+
+#. translators: 1: rows written, 2: rows to write.
+#: includes/class-admin-page.php:574
+#, php-format
+msgid "%1$s of %2$s rows written."
+msgstr ""
+
+#: includes/class-admin-page.php:580
+msgid "SKUs not found"
+msgstr ""
+
+#: includes/class-admin-page.php:587
+msgid "and more"
+msgstr ""
+
+#: includes/class-admin-page.php:597
+msgid "Line"
+msgstr ""
+
+#: includes/class-admin-page.php:597
+msgid "Problem"
+msgstr ""
+
+#: includes/class-admin-page.php:613
+msgid "Close report"
+msgstr ""
+
+#. translators: %s: number of rows.
+#: includes/class-admin-page.php:622
+#, php-format
+msgid "Apply %s row"
+msgid_plural "Apply %s rows"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-page.php:640
+#: includes/woocommerce/class-product-box.php:45
+#: includes/woocommerce/class-storefront.php:248
+#: includes/woocommerce/class-storefront.php:293
+msgid "Compatibility"
+msgstr ""
+
+#: includes/class-admin-page.php:642
+msgid "Model list"
+msgstr ""
+
+#: includes/class-admin-page.php:653
+msgid "Add to what is there"
+msgstr ""
+
+#: includes/class-admin-page.php:654
+msgid "Replace with the file"
+msgstr ""
+
+#: includes/class-admin-page.php:655
+msgid "Remove the rows of the file"
+msgstr ""
+
+#: includes/class-admin-page.php:673
+msgid "Levels"
+msgstr ""
+
+#: includes/class-admin-page.php:674
+msgid "The lists a customer goes through to find what they own, such as make, model and engine. Rename them if you sell parts for something else, such as appliances or printers. Empty names use the default in the visitor's language."
+msgstr ""
+
+#. translators: %d: level number.
+#: includes/class-admin-page.php:683
+#: includes/class-settings.php:147
+#, php-format
+msgid "Level %d"
+msgstr ""
+
+#. translators: %d: level number.
+#: includes/class-admin-page.php:691
+#, php-format
+msgid "Remove level %d"
+msgstr ""
+
+#. translators: %d: level number.
+#: includes/class-admin-page.php:691
+#: includes/woocommerce/class-finder.php:137
+#: includes/woocommerce/class-product-box.php:126
+#: includes/woocommerce/class-product-box.php:163
+#: includes/woocommerce/class-product-box.php:220
+#: includes/woocommerce/class-product-box.php:244
+#: includes/woocommerce/class-storefront.php:133
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin-page.php:696
+msgid "Name for the models you have"
+msgstr ""
+
+#: includes/class-admin-page.php:709
+msgid "A new level gives the models you have the name you choose. Removing the last level merges the models left with the same names."
+msgstr ""
+
+#. translators: %s: highest number of levels.
+#: includes/class-admin-page.php:711
+#, php-format
+msgid "Up to %s levels."
+msgstr ""
+
+#: includes/class-admin-page.php:717
+msgid "Add a level"
+msgstr ""
+
+#: includes/class-admin-page.php:723
+msgid "Fewer levels"
+msgstr ""
+
+#. translators: 1: name of the last level that stays, such as "Model", 2: number of models.
+#: includes/class-admin-page.php:734
+#, php-format
+msgid "Stopping at \"%1$s\", %2$s model has the same names as another one: it becomes part of it, with its parts and years."
+msgid_plural "Stopping at \"%1$s\", %2$s models have the same names as others: each becomes part of the first one, with its parts and years."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: name of the last level that stays, such as "Model".
+#: includes/class-admin-page.php:740
+#, php-format
+msgid "Stopping at \"%s\", every model keeps names of its own: nothing is merged."
+msgstr ""
+
+#: includes/class-admin-page.php:747
+msgid "A model that takes others in loses its K-Type number, because it no longer names one exact type."
+msgstr ""
+
+#: includes/class-admin-page.php:749
+msgid "Export the compatibility file first if you may want the old names back."
+msgstr ""
+
+#: includes/class-admin-page.php:750
+msgid "Export compatibility"
+msgstr ""
+
+#: includes/class-admin-page.php:756
+msgid "Remove the last levels"
+msgstr ""
+
+#: includes/class-admin-page.php:761
+msgid "Customers choose a year after the last level, and each part says the years it fits. Turn off for things without a model year. Saved years are kept."
+msgstr ""
+
+#: includes/class-admin-page.php:761
+msgid "Use years"
+msgstr ""
+
+#: includes/class-admin-page.php:766
+msgid "Shop"
+msgstr ""
+
+#. translators: %s: shortcode.
+#: includes/class-admin-page.php:771
+#, php-format
+msgid "Add the finder with the \"Parts finder\" block, or with the %s shortcode in classic themes and page builders."
+msgstr ""
+
+#: includes/class-admin-page.php:778
+msgid "Catalog filter"
+msgstr ""
+
+#: includes/class-admin-page.php:778
+msgid "Once a customer chooses a model, shop, category and search pages list only the parts that fit it and universal parts. A banner lets them show everything again."
+msgstr ""
+
+#: includes/class-admin-page.php:778
+msgid "Filter the catalog"
+msgstr ""
+
+#: includes/class-admin-page.php:779
+msgid "Fit notice"
+msgstr ""
+
+#: includes/class-admin-page.php:779
+msgid "Under the price: whether the product fits the chosen model, or how many models it fits."
+msgstr ""
+
+#: includes/class-admin-page.php:779
+msgid "Show the notice"
+msgstr ""
+
+#: includes/class-admin-page.php:780
+msgid "Compatibility tab"
+msgstr ""
+
+#: includes/class-admin-page.php:780
+msgid "A product tab with the full list of compatible models and the reference codes."
+msgstr ""
+
+#: includes/class-admin-page.php:780
+msgid "Show the tab"
+msgstr ""
+
+#: includes/class-admin-page.php:781
+msgid "Reference codes on the product page"
+msgstr ""
+
+#: includes/class-admin-page.php:781
+msgid "Turn off to keep codes searchable without showing them, for example codes of other aftermarket brands."
+msgstr ""
+
+#: includes/class-admin-page.php:781
+msgid "Show the codes"
+msgstr ""
+
+#: includes/class-admin-page.php:782
+msgid "Search by code"
+msgstr ""
+
+#: includes/class-admin-page.php:782
+msgid "The shop search and the product list in the dashboard find products by their reference codes, written in any form."
+msgstr ""
+
+#: includes/class-admin-page.php:782
+msgid "Search the codes"
+msgstr ""
+
+#: includes/class-admin-page.php:788
+#: includes/class-admin-page.php:792
+msgid "Model pages"
+msgstr ""
+
+#: includes/class-admin-page.php:789
+msgid "A page for each model and each level, such as /parts/maker/model-125/, with the parts that fit it, its own title and description, breadcrumbs and a place in the sitemap. Customers who search a model on a search engine land on its parts."
+msgstr ""
+
+#: includes/class-admin-page.php:792
+msgid "Turning this on creates one page that holds them all. Rename its slug to change the start of every address. Pages without parts made for the model are not indexed."
+msgstr ""
+
+#: includes/class-admin-page.php:792
+msgid "Publish a page for each model"
+msgstr ""
+
+#: includes/class-admin-page.php:798
+msgid "Page that holds them"
+msgstr ""
+
+#: includes/class-admin-page.php:802
+msgid "Edit the page"
+msgstr ""
+
+#: includes/class-admin-page.php:810
+msgid "Data"
+msgstr ""
+
+#: includes/class-admin-page.php:812
+msgid "Data on uninstall"
+msgstr ""
+
+#: includes/class-admin-page.php:812
+msgid "Leave this off to keep models, compatibility and codes if you uninstall and install the plugin again."
+msgstr ""
+
+#: includes/class-admin-page.php:812
+msgid "Delete all plugin data on uninstall"
+msgstr ""
+
+#: includes/class-admin-page.php:814
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin-page.php:825
+msgid "Empty the model list"
+msgstr ""
+
+#: includes/class-admin-page.php:826
+msgid "Deletes every model and the compatibility that points to them. Products, reference codes and universal parts stay."
+msgstr ""
+
+#: includes/class-admin-page.php:829
+msgid "Delete every model"
+msgstr ""
+
+#: includes/class-admin-page.php:832
+msgid "Empty the list"
+msgstr ""
+
+#: includes/class-admin-page.php:845
+#: includes/class-admin-page.php:1015
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-admin-page.php:930
+msgid "Choose a CSV file."
+msgstr ""
+
+#: includes/class-admin-page.php:946
+msgid "The file could not be uploaded."
+msgstr ""
+
+#: includes/class-models.php:426
+msgctxt "name of a new level for the models already listed"
+msgid "All"
+msgstr ""
+
+#. translators: %d: first year.
+#: includes/class-models.php:796
+#, php-format
+msgid "from %d"
+msgstr ""
+
+#. translators: %d: last year.
+#: includes/class-models.php:800
+#, php-format
+msgid "until %d"
+msgstr ""
+
+#: includes/class-settings.php:136
+msgid "Make"
+msgstr ""
+
+#: includes/class-settings.php:138
+msgid "Model"
+msgstr ""
+
+#: includes/class-settings.php:140
+msgid "Version"
+msgstr ""
+
+#: includes/class-settings.php:142
+msgid "Engine"
+msgstr ""
+
+#: includes/class-settings.php:144
+msgid "Variant"
+msgstr ""
+
+#: includes/woocommerce/class-cascade.php:90
+#: includes/woocommerce/class-finder.php:192
+#: includes/woocommerce/class-product-box.php:204
+msgid "Choose…"
+msgstr ""
+
+#: includes/woocommerce/class-cascade.php:91
+#: includes/woocommerce/class-finder.php:159
+msgid "Any year"
+msgstr ""
+
+#: includes/woocommerce/class-cascade.php:92
+msgid "The list could not be loaded. Please try again."
+msgstr ""
+
+#: includes/woocommerce/class-codes.php:83
+msgid "Equivalent"
+msgstr ""
+
+#: includes/woocommerce/class-codes.php:83
+msgid "Original (OE)"
+msgstr ""
+
+#: includes/woocommerce/class-csv.php:54
+msgid "The file is empty."
+msgstr ""
+
+#: includes/woocommerce/class-csv.php:62
+msgid "The file could not be read."
+msgstr ""
+
+#: includes/woocommerce/class-csv.php:75
+msgid "The file has no header row."
+msgstr ""
+
+#: includes/woocommerce/class-finder.php:112
+msgid "The parts finder appears here once you add models in WooCommerce > Fitment."
+msgstr ""
+
+#: includes/woocommerce/class-finder.php:121
+msgid "Find compatible parts"
+msgstr ""
+
+#: includes/woocommerce/class-finder.php:135
+msgid "Your choice:"
+msgstr ""
+
+#: includes/woocommerce/class-finder.php:142
+msgid "Your other models:"
+msgstr ""
+
+#: includes/woocommerce/class-finder.php:157
+msgid "Year"
+msgstr ""
+
+#: includes/woocommerce/class-finder.php:166
+msgid "Show parts"
+msgstr ""
+
+#. translators: %s: list of column names.
+#: includes/woocommerce/class-importer.php:153
+#, php-format
+msgid "Missing columns: %s. Check the header row against the template."
+msgstr ""
+
+#. translators: %s: the value found.
+#: includes/woocommerce/class-importer.php:430
+#, php-format
+msgid "K-Type \"%s\" is not a whole number greater than zero."
+msgstr ""
+
+#. translators: %s: names of the levels, such as "Make, Model".
+#: includes/woocommerce/class-importer.php:445
+#, php-format
+msgid "Every level needs a name, or the row needs a K-Type number: %s."
+msgstr ""
+
+#. translators: %s: K-Type number.
+#: includes/woocommerce/class-importer.php:453
+#, php-format
+msgid "No model has K-Type %s yet. Add the names of its levels so it can be created, or add the model first."
+msgstr ""
+
+#. translators: %s: K-Type number.
+#: includes/woocommerce/class-importer.php:457
+#, php-format
+msgid "No model has K-Type %s."
+msgstr ""
+
+#. translators: 1: the value found, 2: lowest year, 3: highest year.
+#: includes/woocommerce/class-importer.php:466
+#, php-format
+msgid "Year \"%1$s\" is not a year between %2$d and %3$d."
+msgstr ""
+
+#: includes/woocommerce/class-importer.php:494
+msgid "The code is empty."
+msgstr ""
+
+#. translators: %s: the value found.
+#: includes/woocommerce/class-importer.php:502
+#, php-format
+msgid "Type \"%s\" is not oe or equivalent."
+msgstr ""
+
+#: includes/woocommerce/class-model-pages.php:102
+msgid "Parts"
+msgstr ""
+
+#: includes/woocommerce/class-model-pages.php:324
+msgid "Breadcrumbs"
+msgstr ""
+
+#. translators: %s: production years, such as "1977–2011".
+#: includes/woocommerce/class-model-pages.php:356
+#, php-format
+msgid "Production years: %s"
+msgstr ""
+
+#: includes/woocommerce/class-model-pages.php:359
+msgid "Compatible parts"
+msgstr ""
+
+#: includes/woocommerce/class-model-pages.php:362
+msgid "No parts are listed for this model yet. Universal parts fit it anyway."
+msgstr ""
+
+#. translators: %s: model name, such as "Maker Model 125".
+#: includes/woocommerce/class-model-pages.php:407
+#: includes/woocommerce/class-model-pages.php:428
+#, php-format
+msgid "Parts for %s"
+msgstr ""
+
+#. translators: 1: model name, 2: number of parts.
+#: includes/woocommerce/class-model-pages.php:477
+#, php-format
+msgid "Parts that fit the %1$s: %2$d compatible part, with years and fitting notes."
+msgid_plural "Parts that fit the %1$s: %2$d compatible parts, with years and fitting notes."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: model name.
+#: includes/woocommerce/class-model-pages.php:482
+#, php-format
+msgid "Parts that fit the %s."
+msgstr ""
+
+#: includes/woocommerce/class-privacy.php:34
+msgid "DROVNE Fitment for WooCommerce stores no personal data on the server and contacts no outside service. Review this suggested text before you use it."
+msgstr ""
+
+#: includes/woocommerce/class-privacy.php:35
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/woocommerce/class-privacy.php:36
+msgid "When you choose a model in our shop, your browser keeps it, the chosen year and up to two models you chose before in a cookie named drovne_fitment_model for up to 90 days, so we can show the parts that fit and let you pick them again. The cookie holds no personal data and is not sent to anyone else. You can remove your choice with the \"Remove\" link next to it."
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:100
+#: includes/woocommerce/class-storefront.php:163
+msgid "Universal part"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:101
+msgid "Fits every model: it stays visible whatever model the customer chooses."
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:107
+msgid "Compatible models"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:110
+msgid "There are no models yet."
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:111
+msgid "Add models"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:122
+#: includes/woocommerce/class-product-box.php:210
+msgid "From year"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:123
+#: includes/woocommerce/class-product-box.php:211
+msgid "To year"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:125
+#: includes/woocommerce/class-product-box.php:219
+#: includes/woocommerce/class-storefront.php:318
+msgid "Note"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:147
+msgid "Leave the years empty when the part fits every year of the model."
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:155
+msgid "Customers find this product by searching any of these codes, with or without spaces, dots and dashes."
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:160
+#: includes/woocommerce/class-product-box.php:237
+#: includes/woocommerce/class-storefront.php:360
+msgid "Type"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:161
+#: includes/woocommerce/class-product-box.php:242
+#: includes/woocommerce/class-storefront.php:361
+msgid "Brand"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:162
+#: includes/woocommerce/class-product-box.php:243
+#: includes/woocommerce/class-storefront.php:362
+msgid "Code"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:178
+msgid "Add code"
+msgstr ""
+
+#: includes/woocommerce/class-product-box.php:242
+msgid "e.g. the maker"
+msgstr ""
+
+#. translators: %s: model name.
+#: includes/woocommerce/class-product-list-filter.php:115
+#, php-format
+msgid "Showing the products that fit %s."
+msgstr ""
+
+#: includes/woocommerce/class-product-list-filter.php:116
+msgid "This model no longer exists."
+msgstr ""
+
+#: includes/woocommerce/class-product-list-filter.php:122
+#: includes/woocommerce/class-storefront.php:129
+msgid "Show all products"
+msgstr ""
+
+#: includes/woocommerce/class-product-list-filter.php:124
+msgid "Back to models"
+msgstr ""
+
+#. translators: 1: searched code, 2: number of products.
+#: includes/woocommerce/class-storefront.php:114
+#, php-format
+msgid "Code %1$s: %2$d part carries this original or equivalent code."
+msgid_plural "Code %1$s: %2$d parts carry this original or equivalent code."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: model name with year.
+#: includes/woocommerce/class-storefront.php:125
+#, php-format
+msgid "Showing parts that fit your %s."
+msgstr ""
+
+#. translators: %s: model name with year.
+#: includes/woocommerce/class-storefront.php:127
+#, php-format
+msgid "Showing all products. Your saved choice: %s."
+msgstr ""
+
+#: includes/woocommerce/class-storefront.php:130
+msgid "Show only parts that fit"
+msgstr ""
+
+#. translators: %s: model name with year.
+#: includes/woocommerce/class-storefront.php:170
+#, php-format
+msgid "Fits your %s"
+msgstr ""
+
+#. translators: %s: model name with year.
+#: includes/woocommerce/class-storefront.php:170
+#, php-format
+msgid "Does not fit your %s"
+msgstr ""
+
+#: includes/woocommerce/class-storefront.php:173
+#: includes/woocommerce/class-storefront.php:184
+msgid "See compatibility"
+msgstr ""
+
+#. translators: %d: number of models.
+#: includes/woocommerce/class-storefront.php:181
+#, php-format
+msgid "Compatible with %d model"
+msgid_plural "Compatible with %d models"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of original codes, such as "Maker 1234567".
+#: includes/woocommerce/class-storefront.php:200
+#, php-format
+msgid "Replaces original code %s"
+msgid_plural "Replaces original codes %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/woocommerce/class-storefront.php:295
+msgid "This is a universal part."
+msgstr ""
+
+#: includes/woocommerce/class-storefront.php:302
+#: includes/woocommerce/class-storefront.php:303
+msgid "Search the list"
+msgstr ""
+
+#: includes/woocommerce/class-storefront.php:336
+msgid "Your choice"
+msgstr ""
+
+#: includes/woocommerce/class-storefront.php:341
+msgid "All years"
+msgstr ""
+
+#: includes/woocommerce/class-storefront.php:351
+msgid "Nothing matches your search."
+msgstr ""
+
+#: assets/blocks/finder/index.js:24
+msgid "Title"
+msgstr ""
+
+#: assets/blocks/finder/index.js:25
+msgid "Leave empty for the default title."
+msgstr ""
+
+#: assets/blocks/finder/index.js:32
+msgid "Stay on this page after choosing"
+msgstr ""
+
+#: assets/blocks/finder/index.js:33
+msgid "Off: customers go to the shop page with the parts that fit."
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block title"
+msgid "Parts finder"
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block description"
+msgid "Lets customers choose make, model and year, then lists the parts that fit."
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block keyword"
+msgid "fitment"
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block keyword"
+msgid "compatibility"
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block keyword"
+msgid "parts"
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block keyword"
+msgid "make"
+msgstr ""
+
+#: assets/blocks/finder/block.json
+msgctxt "block keyword"
+msgid "model"
+msgstr ""

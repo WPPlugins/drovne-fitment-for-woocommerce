@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "drovne-fitment/finder",
+	"title": "Parts finder",
+	"category": "woocommerce",
+	"icon": "car",
+	"description": "Lets customers choose make, model and year, then lists the parts that fit.",
+	"keywords": [ "fitment", "compatibility", "parts", "make", "model" ],
+	"textdomain": "drovne-fitment-for-woocommerce",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"stay": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true },
+		"color": { "background": true, "text": true }
+	},
+	"editorScript": "drovne-fitment-finder-editor"
+}

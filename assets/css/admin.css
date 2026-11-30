@@ -1,0 +1,1027 @@
+/* Fitment admin design. Plain CSS with no build step; every rule is scoped to the plugin's own containers. */
+
+.drovne-fitment-app,
+.drovne-fitment-box {
+	--fitment-ink: #14232b;
+	--fitment-ink-2: #51616b;
+	--fitment-ink-3: #7c8a93;
+	--fitment-line: #e3e8ec;
+	--fitment-line-2: #f0f3f5;
+	--fitment-surface: #fff;
+	--fitment-wash: #f6f8f9;
+	--fitment-brand: #1d2a36;
+	--fitment-accent: #c46a12;
+	--fitment-accent-soft: #fbeedd;
+	--fitment-up: #0a7a50;
+	--fitment-up-soft: #e3f5ec;
+	--fitment-down: #b42318;
+	--fitment-down-soft: #fdecea;
+	--fitment-warn: #a15c07;
+	--fitment-warn-soft: #fdf3e0;
+	--fitment-radius: 12px;
+	--fitment-shadow: 0 1px 2px rgba(20, 35, 43, 0.05), 0 4px 16px rgba(20, 35, 43, 0.05);
+	color: var(--fitment-ink);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.drovne-fitment-app {
+	margin: 16px 20px 40px 0;
+	max-width: 1760px;
+}
+
+.drovne-fitment-app *,
+.drovne-fitment-box * {
+	box-sizing: border-box;
+}
+
+/* Header */
+
+.drovne-fitment-header {
+	align-items: center;
+	background: var(--fitment-brand);
+	border-radius: var(--fitment-radius);
+	box-shadow: var(--fitment-shadow);
+	color: #fff;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 32px;
+	justify-content: space-between;
+	margin-bottom: 20px;
+	padding: 14px 20px;
+}
+
+.drovne-fitment-brand {
+	align-items: center;
+	display: flex;
+	gap: 12px;
+}
+
+.drovne-fitment-brand svg {
+	display: block;
+	flex: none;
+}
+
+.drovne-fitment-app .drovne-fitment-title {
+	color: #fff;
+	font-size: 17px;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	margin: 0;
+	padding: 0;
+}
+
+.drovne-fitment-brand p {
+	color: #aab8c4;
+	font-size: 12px;
+	margin: 2px 0 0;
+}
+
+.drovne-fitment-nav {
+	background: rgba(255, 255, 255, 0.09);
+	border-radius: 9px;
+	display: flex;
+	gap: 2px;
+	padding: 3px;
+}
+
+.drovne-fitment-nav a {
+	border-radius: 7px;
+	color: #d3dce4;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 6px 14px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.drovne-fitment-nav a:hover {
+	color: #fff;
+}
+
+.drovne-fitment-nav a[aria-current="page"] {
+	background: #fff;
+	color: var(--fitment-brand);
+}
+
+.drovne-fitment-nav a:focus-visible,
+.drovne-fitment-app a:focus-visible,
+.drovne-fitment-btn:focus-visible {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--fitment-accent);
+	outline: none;
+}
+
+/* Notices keep their WordPress look but sit in the layout. */
+
+.drovne-fitment-app .notice {
+	border-radius: 8px;
+	margin: 0 0 16px;
+}
+
+/* Stats */
+
+.drovne-fitment-stats {
+	display: grid;
+	gap: 14px;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	margin-bottom: 20px;
+}
+
+.drovne-fitment-stat {
+	background: var(--fitment-surface);
+	border: 1px solid var(--fitment-line);
+	border-radius: var(--fitment-radius);
+	box-shadow: var(--fitment-shadow);
+	padding: 16px 18px;
+}
+
+.drovne-fitment-stat-label {
+	color: var(--fitment-ink-2);
+	display: block;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.drovne-fitment-stat-value {
+	color: var(--fitment-ink);
+	display: block;
+	font-size: 25px;
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+	line-height: 1.25;
+	margin-top: 6px;
+}
+
+.drovne-fitment-stat-note {
+	color: var(--fitment-ink-3);
+	display: block;
+	font-size: 12px;
+	margin-top: 4px;
+}
+
+.drovne-fitment-stat.is-alert {
+	background: var(--fitment-down-soft);
+	border-color: #f6cfcb;
+}
+
+.drovne-fitment-stat.is-alert .drovne-fitment-stat-value {
+	color: var(--fitment-down);
+}
+
+/* Cards */
+
+.drovne-fitment-card {
+	background: var(--fitment-surface);
+	border: 1px solid var(--fitment-line);
+	border-radius: var(--fitment-radius);
+	box-shadow: var(--fitment-shadow);
+	margin-bottom: 20px;
+}
+
+.drovne-fitment-card.is-danger {
+	border-color: #f0b8b2;
+}
+
+.drovne-fitment-card-head {
+	border-bottom: 1px solid var(--fitment-line-2);
+	padding: 14px 20px;
+}
+
+.drovne-fitment-app .drovne-fitment-card-head h2 {
+	color: var(--fitment-ink);
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0;
+	padding: 0;
+}
+
+.drovne-fitment-card-head p {
+	color: var(--fitment-ink-2);
+	margin: 3px 0 0;
+}
+
+.drovne-fitment-card-body {
+	padding: 18px 20px;
+}
+
+.drovne-fitment-card-foot {
+	border-top: 1px solid var(--fitment-line-2);
+	color: var(--fitment-ink-3);
+	font-size: 12px;
+	padding: 12px 20px;
+}
+
+.drovne-fitment-columns {
+	align-items: start;
+	display: grid;
+	gap: 20px;
+	grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+.drovne-fitment-head-row {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	justify-content: space-between;
+}
+
+.drovne-fitment-table td.drovne-fitment-wrap {
+	min-width: 220px;
+	white-space: normal;
+}
+
+/* Toolbar */
+
+.drovne-fitment-toolbar {
+	align-items: center;
+	border-bottom: 1px solid var(--fitment-line-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 12px 20px;
+}
+
+.drovne-fitment-toolbar-end {
+	margin-left: auto;
+}
+
+.drovne-fitment-app select,
+.drovne-fitment-app input[type="text"],
+.drovne-fitment-app input[type="number"],
+.drovne-fitment-app input[type="date"],
+.drovne-fitment-app textarea {
+	background-color: #fff;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	box-shadow: none;
+	color: var(--fitment-ink);
+	font-size: 13px;
+	max-width: 100%;
+	min-height: 34px;
+}
+
+.drovne-fitment-app select:focus,
+.drovne-fitment-app input[type="text"]:focus,
+.drovne-fitment-app input[type="number"]:focus,
+.drovne-fitment-app input[type="date"]:focus,
+.drovne-fitment-app textarea:focus {
+	border-color: var(--fitment-accent);
+	box-shadow: 0 0 0 1px var(--fitment-accent);
+	outline: none;
+}
+
+.drovne-fitment-chip {
+	align-items: center;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	cursor: pointer;
+	display: inline-flex;
+	gap: 6px;
+	min-height: 34px;
+	padding: 0 10px;
+}
+
+.drovne-fitment-app .drovne-fitment-chip input {
+	margin: 0;
+}
+
+/* Buttons */
+
+.drovne-fitment-btn {
+	align-items: center;
+	background: #fff;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	color: var(--fitment-ink);
+	cursor: pointer;
+	display: inline-flex;
+	font-size: 13px;
+	font-weight: 500;
+	gap: 6px;
+	justify-content: center;
+	min-height: 34px;
+	padding: 0 14px;
+	text-decoration: none;
+	transition: background-color 0.12s, border-color 0.12s;
+}
+
+.drovne-fitment-btn:hover {
+	background: var(--fitment-wash);
+	border-color: #b6c2c9;
+	color: var(--fitment-ink);
+}
+
+.drovne-fitment-btn.is-primary {
+	background: var(--fitment-accent);
+	border-color: var(--fitment-accent);
+	color: #fff;
+}
+
+.drovne-fitment-btn.is-primary:hover {
+	background: #a85a0f;
+	border-color: #a85a0f;
+	color: #fff;
+}
+
+.drovne-fitment-btn.is-small {
+	font-size: 12px;
+	min-height: 28px;
+	padding: 0 10px;
+}
+
+/* Tables */
+
+.drovne-fitment-scroll {
+	overflow-x: auto;
+	position: relative;
+}
+
+.drovne-fitment-table {
+	border-collapse: separate;
+	border-spacing: 0;
+	width: 100%;
+}
+
+.drovne-fitment-table th {
+	background: var(--fitment-wash);
+	border-bottom: 1px solid var(--fitment-line);
+	color: var(--fitment-ink-2);
+	font-size: 11.5px;
+	font-weight: 600;
+	padding: 10px 14px;
+	text-align: left;
+	white-space: nowrap;
+}
+
+.drovne-fitment-table th a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.drovne-fitment-table th a:hover,
+.drovne-fitment-table th.is-sorted a {
+	color: var(--fitment-accent);
+}
+
+.drovne-fitment-table td {
+	background: var(--fitment-surface);
+	border-bottom: 1px solid var(--fitment-line-2);
+	font-variant-numeric: tabular-nums;
+	padding: 11px 14px;
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+.drovne-fitment-table tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.drovne-fitment-table tbody tr:hover td {
+	background: #fafbfc;
+}
+
+.drovne-fitment-table .is-num {
+	text-align: right;
+}
+
+.drovne-fitment-table .is-empty-row {
+	color: var(--fitment-ink-2);
+	padding: 40px 20px;
+	text-align: center;
+}
+
+.drovne-fitment-sticky {
+	left: 0;
+	position: sticky;
+	z-index: 1;
+}
+
+.drovne-fitment-sub {
+	color: var(--fitment-ink-3);
+	display: block;
+	font-size: 12px;
+}
+
+/* Pills */
+
+.drovne-fitment-pill {
+	align-items: center;
+	background: var(--fitment-line-2);
+	border-radius: 999px;
+	color: var(--fitment-ink-2);
+	display: inline-flex;
+	font-size: 11.5px;
+	font-weight: 600;
+	gap: 3px;
+	line-height: 1;
+	padding: 4px 8px;
+	white-space: nowrap;
+}
+
+.drovne-fitment-pill.is-up,
+.drovne-fitment-pill.is-good {
+	background: var(--fitment-up-soft);
+	color: var(--fitment-up);
+}
+
+.drovne-fitment-pill.is-down,
+.drovne-fitment-pill.is-bad {
+	background: var(--fitment-down-soft);
+	color: var(--fitment-down);
+}
+
+.drovne-fitment-pill.is-busy {
+	background: var(--fitment-warn-soft);
+	color: var(--fitment-warn);
+}
+
+.drovne-fitment-pill-link {
+	border-radius: 999px;
+	display: inline-flex;
+	text-decoration: none;
+}
+
+.drovne-fitment-pill-link .drovne-fitment-pill {
+	transition: box-shadow 0.15s ease;
+}
+
+.drovne-fitment-pill-link .drovne-fitment-pill::after {
+	content: "\2192";
+	font-weight: 700;
+}
+
+.drovne-fitment-pill-link:hover .drovne-fitment-pill,
+.drovne-fitment-pill-link:focus-visible .drovne-fitment-pill {
+	box-shadow: 0 0 0 2px var(--fitment-up);
+}
+
+.drovne-fitment-pill-link:focus {
+	box-shadow: none;
+	outline: 2px solid var(--fitment-accent);
+	outline-offset: 2px;
+}
+
+.drovne-fitment-muted {
+	color: var(--fitment-ink-3);
+}
+
+/* Pagination */
+
+.drovne-fitment-pages {
+	align-items: center;
+	border-top: 1px solid var(--fitment-line-2);
+	color: var(--fitment-ink-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+	justify-content: space-between;
+	padding: 12px 20px;
+}
+
+.drovne-fitment-pages .page-numbers {
+	border-radius: 6px;
+	color: var(--fitment-ink-2);
+	display: inline-block;
+	min-width: 28px;
+	padding: 4px 8px;
+	text-align: center;
+	text-decoration: none;
+}
+
+.drovne-fitment-pages a.page-numbers:hover {
+	background: var(--fitment-wash);
+}
+
+.drovne-fitment-pages .page-numbers.current {
+	background: var(--fitment-accent-soft);
+	color: var(--fitment-accent);
+	font-weight: 600;
+}
+
+/* Forms */
+
+.drovne-fitment-field {
+	margin-bottom: 18px;
+}
+
+.drovne-fitment-field:last-child {
+	margin-bottom: 0;
+}
+
+.drovne-fitment-field > label,
+.drovne-fitment-field-label {
+	color: var(--fitment-ink);
+	display: block;
+	font-weight: 600;
+	margin-bottom: 6px;
+}
+
+.drovne-fitment-help {
+	color: var(--fitment-ink-2);
+	display: block;
+	font-size: 12px;
+	margin-top: 6px;
+}
+
+.drovne-fitment-app .drovne-fitment-wide {
+	width: 100%;
+}
+
+.drovne-fitment-inline {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.drovne-fitment-inline label {
+	align-items: center;
+	display: inline-flex;
+	font-weight: 500;
+	gap: 6px;
+}
+
+.drovne-fitment-app .drovne-fitment-short {
+	width: 84px;
+}
+
+.drovne-fitment-unit {
+	color: var(--fitment-ink-2);
+	font-weight: 600;
+}
+
+.drovne-fitment-actions {
+	align-items: center;
+	border-top: 1px solid var(--fitment-line-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: flex-end;
+	padding: 14px 20px;
+}
+
+.drovne-fitment-setting {
+	align-items: start;
+	border-bottom: 1px solid var(--fitment-line-2);
+	display: grid;
+	gap: 8px 32px;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+	padding: 16px 20px;
+}
+
+.drovne-fitment-setting[hidden] {
+	display: none;
+}
+
+.drovne-fitment-setting:last-child {
+	border-bottom: 0;
+}
+
+.drovne-fitment-setting-title {
+	color: var(--fitment-ink);
+	display: block;
+	font-weight: 600;
+}
+
+/* Switch: a real checkbox, so keyboards and screen readers keep working. */
+
+.drovne-fitment-switch {
+	align-items: flex-start;
+	cursor: pointer;
+	display: inline-flex;
+	gap: 10px;
+}
+
+.drovne-fitment-field > label.drovne-fitment-switch {
+	display: inline-flex;
+	font-weight: 500;
+	margin-bottom: 0;
+}
+
+.drovne-fitment-app .drovne-fitment-switch input {
+	appearance: none;
+	background: #c4ced4;
+	border: 0;
+	border-radius: 999px;
+	box-shadow: none;
+	cursor: pointer;
+	flex: none;
+	height: 20px;
+	margin: 0;
+	min-width: 36px;
+	position: relative;
+	transition: background-color 0.15s;
+	width: 36px;
+}
+
+.drovne-fitment-app .drovne-fitment-switch input::before {
+	background: #fff;
+	border-radius: 50%;
+	content: "";
+	height: 16px;
+	left: 2px;
+	margin: 0;
+	position: absolute;
+	top: 2px;
+	transition: transform 0.15s;
+	width: 16px;
+}
+
+.drovne-fitment-app .drovne-fitment-switch input:checked {
+	background: var(--fitment-accent);
+}
+
+.drovne-fitment-app .drovne-fitment-switch input:checked::before {
+	transform: translateX(16px);
+}
+
+.drovne-fitment-app .drovne-fitment-switch input:focus-visible {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--fitment-accent);
+	outline: none;
+}
+
+/* Small screens */
+
+@media (max-width: 1400px) {
+	.drovne-fitment-columns {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 960px) {
+	.drovne-fitment-setting {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (max-width: 782px) {
+	.drovne-fitment-app {
+		margin-right: 10px;
+	}
+
+	.drovne-fitment-nav {
+		width: 100%;
+	}
+
+	.drovne-fitment-nav a {
+		flex: 1;
+		padding: 6px 8px;
+		text-align: center;
+	}
+
+	.drovne-fitment-toolbar-end {
+		margin-left: 0;
+	}
+
+	.drovne-fitment-stats {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.drovne-fitment-stat-value {
+		font-size: 20px;
+	}
+
+	.drovne-fitment-sticky {
+		position: static;
+	}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.drovne-fitment-app *,
+	.drovne-fitment-box * {
+		transition: none;
+	}
+}
+
+/* Fitment additions */
+
+.drovne-fitment-stat.is-good .drovne-fitment-stat-value {
+	color: var(--fitment-up);
+}
+
+.drovne-fitment-stats.is-compact {
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	margin-bottom: 16px;
+}
+
+.drovne-fitment-stats.is-compact .drovne-fitment-stat {
+	box-shadow: none;
+	padding: 12px 14px;
+}
+
+.drovne-fitment-stats.is-compact .drovne-fitment-stat-value {
+	font-size: 20px;
+}
+
+.drovne-fitment-card-body h3 {
+	color: var(--fitment-ink);
+	font-size: 13px;
+	font-weight: 600;
+	margin: 18px 0 8px;
+}
+
+.drovne-fitment-card-body .drovne-fitment-scroll {
+	border: 1px solid var(--fitment-line);
+	border-radius: 8px;
+}
+
+.drovne-fitment-btn.is-danger {
+	color: var(--fitment-down);
+}
+
+.drovne-fitment-btn.is-danger:hover {
+	background: var(--fitment-down-soft);
+	border-color: #f0b8b2;
+	color: var(--fitment-down);
+}
+
+.drovne-fitment-row-actions {
+	text-align: right;
+}
+
+.drovne-fitment-row-actions form {
+	display: inline;
+	margin: 0 0 0 6px;
+}
+
+.drovne-fitment-actions form {
+	margin: 0;
+}
+
+.drovne-fitment-progress {
+	background: var(--fitment-line-2);
+	border-radius: 999px;
+	height: 10px;
+	margin: 4px 0 8px;
+	overflow: hidden;
+}
+
+.drovne-fitment-progress span {
+	background: var(--fitment-accent);
+	display: block;
+	height: 100%;
+	transition: width 0.3s;
+}
+
+.drovne-fitment-export-row {
+	align-items: center;
+	border-bottom: 1px solid var(--fitment-line-2);
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 20px;
+	justify-content: space-between;
+	padding: 0 0 14px;
+	margin-bottom: 14px;
+}
+
+.drovne-fitment-columns-list {
+	background: none;
+	color: var(--fitment-ink-3);
+	display: block;
+	font-size: 11.5px;
+	margin-top: 4px;
+	padding: 0;
+}
+
+.drovne-fitment-codes-list code {
+	background: var(--fitment-wash);
+	border: 1px solid var(--fitment-line);
+	border-radius: 5px;
+	display: inline-block;
+	margin: 0 4px 4px 0;
+	padding: 2px 6px;
+}
+
+.drovne-fitment-app input[type="search"],
+.drovne-fitment-app input[type="file"] {
+	max-width: 100%;
+}
+
+.drovne-fitment-app input[type="search"] {
+	background-color: #fff;
+	border: 1px solid #cfd7dc;
+	border-radius: 7px;
+	min-height: 34px;
+}
+
+.drovne-fitment-app .drovne-fitment-switch span {
+	padding-top: 1px;
+}
+
+/* Product editor tab: lives inside WooCommerce's product data box. */
+
+#woocommerce-product-data ul.wc-tabs li.drovne_fit_options a::before {
+	content: "\f16b";
+}
+
+.drovne-fitment-box {
+	padding: 4px 12px 12px;
+}
+
+.drovne-fitment-box-section {
+	border-bottom: 1px solid var(--fitment-line-2);
+	padding: 14px 0;
+}
+
+.drovne-fitment-box-section:last-child {
+	border-bottom: 0;
+}
+
+.drovne-fitment-box h4 {
+	color: var(--fitment-ink);
+	font-size: 13px;
+	margin: 0 0 8px;
+}
+
+.drovne-fitment-box .drovne-fitment-help {
+	color: var(--fitment-ink-2);
+	display: block;
+	font-size: 12px;
+	margin: 2px 0 8px;
+}
+
+.drovne-fitment-box p .drovne-fitment-help {
+	display: inline;
+	margin-left: 8px;
+}
+
+.woocommerce_options_panel .drovne-fitment-box-section p {
+	margin: 8px 0 0;
+	padding: 0;
+}
+
+.drovne-fitment-box-table {
+	border: 1px solid var(--fitment-line);
+	border-radius: 8px;
+	overflow-x: auto;
+	position: relative;
+}
+
+.drovne-fitment-box-table table {
+	border-collapse: collapse;
+	min-width: 620px;
+	width: 100%;
+}
+
+.drovne-fitment-box-table th {
+	background: var(--fitment-wash);
+	border-bottom: 1px solid var(--fitment-line);
+	color: var(--fitment-ink-2);
+	font-size: 11.5px;
+	font-weight: 600;
+	padding: 7px 8px;
+	text-align: left;
+}
+
+.drovne-fitment-box-table td {
+	border-bottom: 1px solid var(--fitment-line-2);
+	padding: 6px 8px;
+	vertical-align: middle;
+}
+
+.drovne-fitment-box-table tbody tr:last-child td {
+	border-bottom: 0;
+}
+
+.woocommerce_options_panel .drovne-fitment-box-table select,
+.woocommerce_options_panel .drovne-fitment-box-table input[type="text"],
+.woocommerce_options_panel .drovne-fitment-box-table input[type="number"] {
+	float: none;
+	margin: 0;
+	width: 100%;
+}
+
+.woocommerce_options_panel .drovne-fitment-box-table input.drovne-fitment-year {
+	min-width: 76px;
+}
+
+.woocommerce_options_panel .drovne-fitment-box-table select {
+	min-width: 130px;
+}
+
+.woocommerce_options_panel .drovne-fitment-box-table input.drovne-fitment-note {
+	min-width: 140px;
+}
+
+.drovne-fitment-box-table tbody:empty + tfoot,
+.drovne-fitment-box-table tbody:empty {
+	display: none;
+}
+
+.drovne-fitment-remove {
+	background: none;
+	border: 0;
+	border-radius: 6px;
+	color: var(--fitment-ink-3);
+	cursor: pointer;
+	font-size: 18px;
+	height: 28px;
+	line-height: 1;
+	width: 28px;
+}
+
+.drovne-fitment-remove:hover,
+.drovne-fitment-remove:focus-visible {
+	background: var(--fitment-down-soft);
+	color: var(--fitment-down);
+	outline: none;
+}
+
+.drovne-fitment-box .drovne-fitment-switch {
+	align-items: flex-start;
+	cursor: pointer;
+	display: flex;
+	gap: 10px;
+	margin: 0;
+	width: auto;
+	float: none;
+}
+
+.drovne-fitment-box .drovne-fitment-switch > span {
+	display: block;
+}
+
+.woocommerce_options_panel .drovne-fitment-switch input,
+.drovne-fitment-app .drovne-fitment-switch input {
+	appearance: none;
+	background: #c4ced4;
+	border: 0;
+	border-radius: 999px;
+	box-shadow: none;
+	cursor: pointer;
+	flex: none;
+	float: none;
+	height: 20px;
+	margin: 1px 0 0;
+	min-width: 36px;
+	position: relative;
+	transition: background-color 0.15s;
+	width: 36px;
+}
+
+.woocommerce_options_panel .drovne-fitment-switch input::before,
+.drovne-fitment-app .drovne-fitment-switch input::before {
+	background: #fff;
+	border-radius: 50%;
+	content: "";
+	height: 16px;
+	left: 2px;
+	margin: 0;
+	position: absolute;
+	top: 2px;
+	transition: transform 0.15s;
+	width: 16px;
+}
+
+.woocommerce_options_panel .drovne-fitment-switch input:checked,
+.drovne-fitment-app .drovne-fitment-switch input:checked {
+	background: var(--fitment-accent);
+}
+
+.woocommerce_options_panel .drovne-fitment-switch input:checked::before,
+.drovne-fitment-app .drovne-fitment-switch input:checked::before {
+	transform: translateX(16px);
+}
+
+.drovne-fitment-empty {
+	background: var(--fitment-wash);
+	border: 1px dashed var(--fitment-line);
+	border-radius: 8px;
+	padding: 12px 14px;
+}
+
+.drovne-fitment-setting [hidden] {
+	display: none !important;
+}
+
+.drovne-fitment-merge {
+	background: #fff8ec;
+	border-left: 3px solid #d98a1c;
+}
+
+.drovne-fitment-merge .drovne-fitment-help + .drovne-fitment-help {
+	margin-top: 6px;
+}
+
+.drovne-fitment-fill {
+	display: grid;
+	justify-items: start;
+	gap: 4px;
+	margin-top: 10px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.drovne-fitment-level-field {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+}
+
+.drovne-fitment-level-add {
+	border-top: 1px dashed #dfe5e8;
+}
